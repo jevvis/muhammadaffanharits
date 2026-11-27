@@ -15,11 +15,11 @@ const oswald = Oswald({
 
 
 export const metadata: Metadata = {
-  title: 'Muhammad Affan Harits | Portofolio Akuntansi, Administrasi & Layanan Pelanggan',
+  title: 'Muhammad Affan Harits, S.Akun | Portofolio Akuntansi, Administrasi & Layanan Pelanggan',
   description: 'S1 Akuntansi Syariah UIN Raden Mas Said Surakarta. Customer service, verifikasi data, administrasi, dan perpajakan (Brevet A & B).',
   keywords: ['Muhammad Affan Harits', 'Akuntansi Syariah', 'Brevet Pajak', 'Administrasi', 'Customer Service', 'UIN Raden Mas Said', 'Malang'],
   openGraph: {
-    title: 'Muhammad Affan Harits | Portofolio Akuntansi, Administrasi & Layanan Pelanggan',
+    title: 'Muhammad Affan Harits, S.Akun | Portofolio Akuntansi, Administrasi & Layanan Pelanggan',
     description: 'Akuntansi, Administrasi & Layanan Pelanggan',
     type: 'website',
   },

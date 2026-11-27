@@ -52,7 +52,7 @@ function Page({ n, tone, foot, children }: { n: number; tone: Tone; foot?: strin
         {children}
       </div>
       <footer className="pd-foot" style={{ color: footer, borderColor: footer, zIndex: 5 }}>
-        <span>{cfg.namaLengkap.toUpperCase()}</span>
+        <span>{cfg.namaLengkap.toUpperCase()}, {cfg.gelar}</span>
         <span>{String(n).padStart(2, '0')} / {TOTAL}</span>
       </footer>
     </section>
@@ -157,6 +157,7 @@ export default function PrintDocument() {
           <div style={{ position: 'absolute', left: 0, bottom: '9mm', width: '86mm' }}>
             <p style={{ fontSize: '11pt', color: '#bdbdbd' }}>{t('hero.hey')}</p>
             <p style={{ fontFamily: OSW, fontSize: '30pt', fontWeight: 700, lineHeight: 1.06, textTransform: 'uppercase', marginTop: 2 }}>{cfg.namaBaris.map((b) => <span key={b} style={{ display: 'block' }}>{b}</span>)}</p>
+            <p style={{ fontFamily: OSW, fontSize: '14pt', fontWeight: 600, color: EMB, marginTop: 4 }}>{cfg.gelar}</p>
             <p style={{ fontSize: '9.4pt', lineHeight: 1.5, marginTop: 8, maxWidth: '80mm', color: '#e5e5e5' }}>{t('hero.tagline')}</p>
           </div>
           <div style={{ position: 'absolute', right: 0, bottom: '9mm', width: '82mm', textAlign: 'right' }}>

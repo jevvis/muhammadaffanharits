@@ -72,7 +72,7 @@ export default function Intro() {
           <path className="intro-cap-line" d="M52 10h56v60H52ZM62 20h36v12H62Z" pathLength="100" />
           <path className="intro-cap-mid" d="M64 44h6M77 44h6M90 44h6M64 57h6M77 57h6M90 57h6" pathLength="100" />
         </svg>
-        <p className="intro-name">Muhammad Affan Harits</p>
+        <p className="intro-name">Muhammad Affan Harits, S.Akun</p>
         <p className="intro-role">AKUNTANSI &amp; ADMINISTRASI</p>
       </div>
 

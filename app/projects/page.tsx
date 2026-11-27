@@ -15,7 +15,7 @@ export default function ProjectsPage() {
       {/* Footer */}
       <footer className="py-8 px-4 text-center border-t border-[var(--card-border)] mt-20">
         <p className="text-[var(--muted)] text-sm">
-          © {new Date().getFullYear()} Muhammad Affan Harits. All rights reserved.
+          © {new Date().getFullYear()} Muhammad Affan Harits, S.Akun. All rights reserved.
         </p>
       </footer>
     </main>

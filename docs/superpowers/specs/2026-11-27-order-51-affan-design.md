@@ -29,3 +29,13 @@ tagline kontak, angka "7 bulan di Shopee" (dihitung dari periode CV), terjemahan
 
 ## Privasi
 Diburamkan: NIM/Roll No, NIP/NIK pejabat, dan kode QR pada sertifikat.
+
+## Jawaban klien (27 Nov 2026)
+- Nama kegiatan yang benar: panitia Festival Bazar Syariah.
+- HMPS Akuntansi Syariah diikuti 3 kali: 2021 volunteer, 2022 Kepala Divisi HRD (CV menulis 2021), 2023 volunteer.
+- Volunteer HMPS 2021 dan 2023: Sie Perlengkapan. Foto yang ada hanya dari 2023 (ASPHA 6.0).
+- Magoestos: Kepala Pengembangan Sumber Daya Manusia (PSDM). Periode 2021 — 2022 diambil dari tanggal foto.
+- PBAK Fakultas: Divisi Dokumentasi.
+- Sertifikat bahasa boleh dipasang (TOSE, sudah terpasang).
+- Nama memakai gelar S.Akun.
+- Wajah orang lain di foto kegiatan boleh ditampilkan.
